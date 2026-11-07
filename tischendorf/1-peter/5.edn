@@ -1,0 +1,252 @@
+{:lang :eu,
+ :book :1-peter,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-21T07:42:49.420590541Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "605161da0802634b9f586478d7f54a1ad219d79f2cfdf5aea6e84d6df8b2864a"}},
+ :receipts
+ {1 "2026-10-21T07:42:49.420590541Z",
+  2 "2026-10-21T07:42:49.420590541Z",
+  3 "2026-10-21T07:42:49.420590541Z",
+  4 "2026-10-21T07:42:49.420590541Z",
+  5 "2026-10-21T07:42:49.420590541Z",
+  6 "2026-10-21T07:42:49.420590541Z",
+  7 "2026-10-21T07:42:49.420590541Z",
+  8 "2026-10-21T07:42:49.420590541Z",
+  9 "2026-10-21T07:42:49.420590541Z",
+  10 "2026-10-21T07:42:49.420590541Z",
+  11 "2026-10-21T07:42:49.420590541Z",
+  12 "2026-10-21T07:42:49.420590541Z",
+  13 "2026-10-21T07:42:49.420590541Z",
+  14 "2026-10-21T07:42:49.420590541Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πρεσβυτέρους" "zaharrenei"]
+   ["οὖν" "beraz"]
+   ["τοὺς" "[art.]"]
+   ["ἐν" "han"]
+   ["ὑμῖν" "zuengan"]
+   ["παρακαλῶ" "exhortatzen dut"]
+   ["ὁ" "[art.]"]
+   ["συμπρεσβύτερος" "zaharrenkidea"]
+   ["καὶ" "eta"]
+   ["μάρτυς" "lekukoa"]
+   ["τῶν" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Kristoren"]
+   ["παθημάτων," "nekeen"]
+   ["ὁ" "[art.]"]
+   ["καὶ" "eta"]
+   ["τῆς" "[art.]"]
+   ["μελλούσης" "etorri behar den"]
+   ["ἀποκαλύπτεσθαι" "agertu beharrekoa"]
+   ["δόξης" "gloriaren"]
+   ["κοινωνός·" "partaide"]],
+  2
+  [["ποιμάνατε" "zaindu itzazue"]
+   ["τὸ" "[art.]"]
+   ["ἐν" "zuengan"]
+   ["ὑμῖν" "dagoen"]
+   ["ποίμνιον" "artaldea"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Jainkoaren"]
+   ["μὴ" "ez"]
+   ["ἀναγκαστῶς" "derrigorrez"]
+   ["ἀλλὰ" "baizik"]
+   ["ἑκουσίως" "borondatez"]
+   ["κατὰ" "arabera"]
+   ["θεόν," "Jainkoaren"]
+   ["μηδὲ" "ez eta"]
+   ["αἰσχροκερδῶς" "irabazteko grinaz"]
+   ["ἀλλὰ" "baizik"]
+   ["προθύμως," "alorez"]],
+  3
+  [["μηδ'" "ez eta"]
+   ["ὡς" "bezala"]
+   ["κατακυριεύοντες" "jaun eginik"]
+   ["τῶν" "[art.]"]
+   ["κλήρων" "zatiei"]
+   ["ἀλλὰ" "baizik"]
+   ["τύποι" "eredu"]
+   ["γινόμενοι" "izanik"]
+   ["τοῦ" "[art.]"]
+   ["ποιμνίου·" "artaldearentzat"]],
+  4
+  [["καὶ" "eta"]
+   ["φανερωθέντος" "azaldu denean"]
+   ["τοῦ" "[art.]"]
+   ["ἀρχιποίμενος" "artzain nagusia"]
+   ["κομιεῖσθε" "jasoko duzue"]
+   ["τὸν" "[art.]"]
+   ["ἀμαράντινον" "higatzen ez den"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "gloriaren"]
+   ["στέφανον." "koroa"]],
+  5
+  [["Ὁμοίως," "halaber"]
+   ["νεώτεροι," "gazteek"]
+   ["ὑποτάγητε" "men egin"]
+   ["πρεσβυτέροις." "zaharrenei"]
+   ["πάντες" "denok"]
+   ["δὲ" "berriz"]
+   ["ἀλλήλοις" "elkarri"]
+   ["τὴν" "[art.]"]
+   ["ταπεινοφροσύνην" "umiltasuna"]
+   ["ἐγκομβώσασθε," "jantzi itzazue"]
+   ["ὅτι" "zeren"]
+   ["[ὁ]" "[art.]"]
+   ["θεὸς" "Jainkoak"]
+   ["ὑπερηφάνοις" "harroei"]
+   ["ἀντιτάσσεται," "aur egiten die"]
+   ["ταπεινοῖς" "umilei"]
+   ["δὲ" "berriz"]
+   ["δίδωσιν" "ematen die"]
+   ["χάριν." "grazia"]],
+  6
+  [["ταπεινώθητε" "umil zaitezte"]
+   ["οὖν" "beraz"]
+   ["ὑπὸ" "pean"]
+   ["τὴν" "[art.]"]
+   ["κραταιὰν" "indartsuaren"]
+   ["χεῖραν" "eskuaren"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Jainkoaren"]
+   ["ἵνα" "ginen"]
+   ["ὑμᾶς" "zuek"]
+   ["ὑψώσῃ" "garaitzera gaitzala"]
+   ["ἐν" "ginen"]
+   ["καιρῷ," "une egokian"]],
+  7
+  [["πᾶσαν" "edozein"]
+   ["τὴν" "[art.]"]
+   ["μέριμναν" "ardura"]
+   ["ὑμῶν" "zuen"]
+   ["ἐπιρίψαντες" "botaik"]
+   ["ἐπ'" "gain"]
+   ["αὐτόν," "beraren"]
+   ["ὅτι" "zeren"]
+   ["αὐτῷ" "berari"]
+   ["μέλει" "axola"]
+   ["περὶ" "bidez"]
+   ["ὑμῶν." "zuen"]],
+  8
+  [["Νήψατε," "zarete adi"]
+   ["γρηγορήσατε." "zelatu"]
+   ["ὁ" "[art.]"]
+   ["ἀντίδικος" "aurkaria"]
+   ["ὑμῶν" "zuen"]
+   ["διάβολος" "deabrua"]
+   ["ὡς" "bezala"]
+   ["λέων" "lehoia"]
+   ["ὠρυόμενος" "daroala"]
+   ["περιπατεῖ" "ibili"]
+   ["ζητῶν" "bilatzen"]
+   ["τίνα" "nor"]
+   ["καταπιεῖν·" "iretsi"]],
+  9
+  [["ᾧ" "hari"]
+   ["ἀντίστητε" "aur egin iezaiozue"]
+   ["στερεοὶ" "sendo"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "fedearen"]
+   ["εἰδότες" "jakinik"]
+   ["τὰ" "[art.]"]
+   ["αὐτὰ" "berdinak"]
+   ["τῶν" "[art.]"]
+   ["παθημάτων" "nekeen"]
+   ["τῇ" "[art.]"]
+   ["ἐν" "baren"]
+   ["τῷ" "[art.]"]
+   ["κόσμῳ" "munduan"]
+   ["ὑμῶν" "zuen"]
+   ["ἀδελφότητι" "anaitasunak"]
+   ["ἐπιτελεῖσθαι." "jasaten ari direla"]],
+  10
+  [["ὁ" "[art.]"]
+   ["δὲ" "berriz"]
+   ["θεὸς" "Jainkoak"]
+   ["πάσης" "grina guztiko"]
+   ["χάριτος," "graziaren"]
+   ["ὁ" "[art.]"]
+   ["καλέσας" "deitu zaituena"]
+   ["ὑμᾶς" "zuengana"]
+   ["εἰς" "ra"]
+   ["τὴν" "[art.]"]
+   ["αἰώνιον" "betiko"]
+   ["αὐτοῦ" "bere"]
+   ["δόξαν" "gloriara"]
+   ["ἐν" "Kristoren"]
+   ["Χριστῷ," "Kristo"]
+   ["ὀλίγον" "piska bat"]
+   ["παθόντας" "sufritu ondoren"]
+   ["αὐτὸς" "berak"]
+   ["καταρτίσει," "osatuko zaitu"]
+   ["στηρίξει," "finkatuko zaitu"]
+   ["σθενώσει," "indartuko zaitu"]
+   ["θεμελιώσει." "sendotuko zaitu"]],
+  11
+  [["αὐτῷ" "Hari"]
+   ["τὸ" "[art.]"]
+   ["κράτος" "boterea"]
+   ["εἰς" "betiko"]
+   ["τοὺς" "[art.]"]
+   ["αἰῶνας" "mendeetan"]
+   ["τῶν" "[art.]"]
+   ["αἰώνων," "mendeen"]
+   ["ἀμήν." "amen"]],
+  12
+  [["Διὰ" "Bitartez"]
+   ["Σιλουανοῦ" "Siluanoren"]
+   ["ὑμῖν" "zuei"]
+   ["τοῦ" "[art.]"]
+   ["πιστοῦ" "fidelaren"]
+   ["ἀδελφοῦ," "anairen"]
+   ["ὡς" "bezala"]
+   ["λογίζομαι," "uste dut"]
+   ["δι'" "laburki"]
+   ["ὀλίγων" "nire idatziak"]
+   ["ἔγραψα," "idatzi dizuet"]
+   ["παρακαλῶν" "baketsuz"]
+   ["καὶ" "eta"]
+   ["ἐπιμαρτυρῶν" "berresten"]
+   ["ταύτην" "hau"]
+   ["εἶναι" "izatea"]
+   ["ἀληθῆ" "egia"]
+   ["χάριν" "grazia"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ·" "Jainkoaren"]
+   ["εἰς" "eusten"]
+   ["ἣν" "ari zaretena"]
+   ["στῆτε." "zutik egon zaitezte"]],
+  13
+  [["ἀσπάζεται" "Agurtzen"]
+   ["ὑμᾶς" "zu"]
+   ["ἡ" "[art.]"]
+   ["ἐν" "Babilonian"]
+   ["Βαβυλῶνι" "Babilonia"]
+   ["συνεκλεκτὴ" "hauteskide dena"]
+   ["καὶ" "eta"]
+   ["Μᾶρκος" "Markosek"]
+   ["ὁ" "Markos"]
+   ["υἱός" "semea"]
+   ["μου." "nire"]],
+  14
+  [["ἀσπάσασθε" "Agur zaitezte"]
+   ["ἀλλήλους" "elkarri"]
+   ["ἐν" "maitasunezko"]
+   ["φιλήματι" "musu batean"]
+   ["ἀγάπης." "maitasunaren"]
+   ["Εἰρήνη" "Bakea"]
+   ["ὑμῖν" "zuei"]
+   ["πᾶσιν" "deni"]
+   ["τοῖς" "[art.]"]
+   ["ἐν" "Kristoren"]
+   ["Χριστῷ." "Kristo"]]}}

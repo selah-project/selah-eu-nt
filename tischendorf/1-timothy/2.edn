@@ -1,0 +1,232 @@
+{:lang :eu,
+ :book :1-timothy,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-21T07:42:49.420590541Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-21T07:42:49.420590541Z",
+  2 "2026-10-21T07:42:49.420590541Z",
+  3 "2026-10-21T07:42:49.420590541Z",
+  4 "2026-10-21T07:42:49.420590541Z",
+  5 "2026-10-21T07:42:49.420590541Z",
+  6 "2026-10-21T07:42:49.420590541Z",
+  7 "2026-10-21T07:42:49.420590541Z",
+  8 "2026-10-21T07:42:49.420590541Z",
+  9 "2026-10-21T07:42:49.420590541Z",
+  10 "2026-10-21T07:42:49.420590541Z",
+  11 "2026-10-21T07:42:49.420590541Z",
+  12 "2026-10-21T07:42:49.420590541Z",
+  13 "2026-10-21T07:42:49.420590541Z",
+  14 "2026-10-21T07:42:49.420590541Z",
+  15 "2026-10-21T07:42:49.420590541Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Παρακαλῶ" "exhortatzen dut"]
+   ["οὖν" "beraz"]
+   ["πρῶτον" "lehenik"]
+   ["πάντων" "guztien"]
+   ["ποιεῖσθαι" "egiten"]
+   ["δεήσεις," "eskaerak"]
+   ["προσευχάς," "otoitzak"]
+   ["ἐντεύξεις," "dei-sariak"]
+   ["εὐχαριστίας," "esker onak"]
+   ["ὑπὲρ" "alde"]
+   ["πάντων" "guztien"]
+   ["ἀνθρώπων," "gizonen"]],
+  2
+  [["ὑπὲρ" "alde"]
+   ["βασιλέων" "erregeen"]
+   ["καὶ" "eta"]
+   ["πάντων" "guztien"]
+   ["τῶν" "[art.]"]
+   ["ἐν" "handitan"]
+   ["ὑπεροχῇ" "goi-karguan"]
+   ["ὄντων," "dauden"]
+   ["ἵνα" "non"]
+   ["ἤρεμον" "bare"]
+   ["καὶ" "eta"]
+   ["ἡσύχιον" "isil"]
+   ["βίον" "bizitza"]
+   ["διάγωμεν" "daramagun"]
+   ["ἐν" "bistan"]
+   ["πάσῃ" "edozein"]
+   ["εὐσεβείᾳ" "jainkotasunean"]
+   ["καὶ" "eta"]
+   ["σεμνότητι." "duintasunean"]],
+  3
+  [["τοῦτο" "hau"]
+   ["καλὸν" "ona"]
+   ["καὶ" "eta"]
+   ["ἀπόδεκτον" "onargarria"]
+   ["ἐνώπιον" "aurrean"]
+   ["τοῦ" "[art.]"]
+   ["σωτῆρος" "salbatzailearen"]
+   ["ἡμῶν" "gure"]
+   ["θεοῦ," "Jainkoaren"]],
+  4
+  [["ὃς" "zeinak"]
+   ["πάντας" "guztiak"]
+   ["ἀνθρώπους" "gizonak"]
+   ["θέλει" "nahi ditu"]
+   ["σωθῆναι" "salbatuak izatea"]
+   ["καὶ" "eta"]
+   ["εἰς" "e(ra)"]
+   ["ἐπίγνωσιν" "ezaguera"]
+   ["ἀληθείας" "egiazkoa"]
+   ["ἐλθεῖν." "etortzea"]],
+  5
+  [["εἷς" "bat"]
+   ["γὰρ" "ledonik"]
+   ["θεός," "Jainkoa"]
+   ["εἷς" "bat"]
+   ["καὶ" "eta"]
+   ["μεσίτης" "bitarteko"]
+   ["θεοῦ" "Jainkoaren"]
+   ["καὶ" "eta"]
+   ["ἀνθρώπων," "gizonen"]
+   ["ἄνθρωπος" "gizona"]
+   ["Χριστὸς" "Kristo"]
+   ["Ἰησοῦς," "Jesus"]],
+  6
+  [["ὁ" "[art.]"]
+   ["δοὺς" "emandak"]
+   ["ἑαυτὸν" "bere burua"]
+   ["ἀντίλυτρον" "ordezko prezioa"]
+   ["ὑπὲρ" "alde"]
+   ["πάντων," "denen"]
+   ["τὸ" "[art.]"]
+   ["μαρτύριον" "testigantza"]
+   ["καιροῖς" "garaietan"]
+   ["ἰδίοις·" "bere berezkoetan"]],
+  7
+  [["εἰς" "honetara"]
+   ["ὃ" "zeina"]
+   ["ἐτέθην" "jarri ninduten"]
+   ["ἐγὼ" "ni"]
+   ["κῆρυξ" "predikatzaile"]
+   ["καὶ" "eta"]
+   ["ἀπόστολος" "apostolu"]
+   ["ἀλήθειαν" "egia"]
+   ["λέγω," "esaten dut"]
+   ["οὐ" "ez"]
+   ["ψεύδομαι" "gezurrean ari naiz"]
+   ["διδάσκαλος" "irakasle"]
+   ["ἐθνῶν" "herrien"]
+   ["ἐν" "hartan"]
+   ["πίστει" "fede"]
+   ["καὶ" "eta"]
+   ["ἀληθείᾳ." "egia"]],
+  8
+  [["Βούλομαι" "Nahi dut"]
+   ["οὖν" "beraz"]
+   ["προσεύχεσθαι" "otoitz egitea"]
+   ["τοὺς" "[art.]"]
+   ["ἄνδρας" "gizonak"]
+   ["ἐν" "hartan"]
+   ["παντὶ" "leku"]
+   ["τόπῳ," "oro"]
+   ["ἐπαίροντας" "alzatuz"]
+   ["ὁσίους" "sakratu"]
+   ["χεῖρας" "eskuak"]
+   ["χωρὶς" "gabe"]
+   ["ὀργῆς" "haserre"]
+   ["καὶ" "eta"]
+   ["διαλογισμοῦ·" "eztabaida"]],
+  9
+  [["ὡσαύτως" "halaber"]
+   ["καὶ" "eta"]
+   ["γυναῖκας" "emakumeak"]
+   ["ἐν" "hartan"]
+   ["καταστολῇ" "janzkera"]
+   ["κοσμίῳ" "apain"]
+   ["μετὰ" "hartan"]
+   ["αἰδοῦς" "lotsa"]
+   ["καὶ" "eta"]
+   ["σωφροσύνης" "neurria"]
+   ["κοσμεῖν" "apaintzea"]
+   ["ἑαυτάς," "beren buruak"]
+   ["μὴ" "ez"]
+   ["ἐν" "hartan"]
+   ["πλέγμασιν" "adatsorde"]
+   ["καὶ" "eta"]
+   ["χρυσῷ" "urre"]
+   ["ἢ" "edo"]
+   ["μαργαρίταις" "perla"]
+   ["ἢ" "edo"]
+   ["ἱματισμῷ" "arropa"]
+   ["πολυτελεῖ," "garesti"]],
+  10
+  [["ἀλλ'" "baizik"]
+   ["ὃ" "zeina"]
+   ["πρέπει" "egokitzen"]
+   ["γυναιξὶν" "emakumeei"]
+   ["ἐπαγγελλομέναις" "Jainkoa gurtzen dutenei"]
+   ["θεοσέβειαν," "jainkotza"]
+   ["δι'" "bitartez"]
+   ["ἔργων" "egintza"]
+   ["ἀγαθῶν." "onen"]],
+  11
+  [["Γυνὴ" "Emakume"]
+   ["ἐν" "hartan"]
+   ["ἡσυχίᾳ" "isiltasun"]
+   ["μανθανέτω" "ikas beza"]
+   ["ἐν" "hartan"]
+   ["πάσῃ" "oso"]
+   ["ὑποταγῇ·" "menpekotasun"]],
+  12
+  [["διδάσκειν" "irakasten"]
+   ["δὲ" "baina"]
+   ["γυναικὶ" "emakumeari"]
+   ["οὐκ" "ez"]
+   ["ἐπιτρέπω," "baimentzen dut"]
+   ["οὐδὲ" "ezta"]
+   ["αὐθεντεῖν" "nagusi izaten"]
+   ["ἀνδρός," "gizonaren gainean"]
+   ["ἀλλ'" "baizik"]
+   ["εἶναι" "izan behar duela"]
+   ["ἐν" "isiltasunean"]
+   ["ἡσυχίᾳ." "isilik"]],
+  13
+  [["Ἀδὰμ" "Adam"]
+   ["γὰρ" "Izan ere"]
+   ["πρῶτος" "lehenik"]
+   ["ἐπλάσθη," "moldeatua izan zen"]
+   ["εἶτα" "gero"]
+   ["Εὔα·" "Eva"]],
+  14
+  [["καὶ" "eta"]
+   ["Ἀδὰμ" "Adam"]
+   ["οὐκ" "ez"]
+   ["ἠπατήθη," "iruzur egin zitzaion"]
+   ["ἡ" "[art.]"]
+   ["δὲ" "berriz"]
+   ["γυνὴ" "emakumea"]
+   ["ἐξαπατηθεῖσα" "erabat engainatua"]
+   ["ἐν" "-tan"]
+   ["παραβάσει" "urraketan"]
+   ["γέγονεν," "bihurtu da"]],
+  15
+  [["σωθήσεται" "salbatuko da"]
+   ["δὲ" "berriz"]
+   ["διὰ" "bitartez"]
+   ["τῆς" "[art.]"]
+   ["τεκνογονίας," "haurduntzetik"]
+   ["ἐὰν" "ba"]
+   ["μείνωσιν" "irauten badute"]
+   ["ἐν" "-tan"]
+   ["πίστει" "fede"]
+   ["καὶ" "eta"]
+   ["ἀγάπῃ" "maitasun"]
+   ["καὶ" "eta"]
+   ["ἁγιασμῷ" "santutasun"]
+   ["μετὰ" "-rekin"]
+   ["σωφροσύνης." "neztasun"]]}}

@@ -1,0 +1,239 @@
+{:lang :eu,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-21T07:42:49.420590541Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-21T07:42:49.420590541Z",
+  2 "2026-10-21T07:42:49.420590541Z",
+  3 "2026-10-21T07:42:49.420590541Z",
+  4 "2026-10-21T07:42:49.420590541Z",
+  5 "2026-10-21T07:42:49.420590541Z",
+  6 "2026-10-21T07:42:49.420590541Z",
+  7 "2026-10-21T07:42:49.420590541Z",
+  8 "2026-10-21T07:42:49.420590541Z",
+  9 "2026-10-21T07:42:49.420590541Z",
+  10 "2026-10-21T07:42:49.420590541Z",
+  11 "2026-10-21T07:42:49.420590541Z",
+  12 "2026-10-21T07:42:49.420590541Z",
+  13 "2026-10-21T07:42:49.420590541Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "ba"]
+   ["ταῖς" "[art.]"]
+   ["γλώσσαις" "miezoei"]
+   ["τῶν" "[art.]"]
+   ["ἀνθρώπων" "gizakien"]
+   ["λαλῶ" "hitz egiten dut"]
+   ["καὶ" "eta"]
+   ["τῶν" "[art.]"]
+   ["ἀγγέλων," "aingeruen"]
+   ["ἀγάπην" "maitasuna"]
+   ["δὲ" "baina"]
+   ["μὴ" "ez"]
+   ["ἔχω," "dut"]
+   ["γέγονα" "bihurtu naiz"]
+   ["χαλκὸς" "brontze"]
+   ["ἠχῶν" "dirdira egiten duena"]
+   ["ἢ" "edo"]
+   ["κύμβαλον" "zinbalba"]
+   ["ἀλαλάζον." "karkara egiten duena"]],
+  2
+  [["καὶ" "eta"]
+   ["ἐὰν" "ba"]
+   ["ἔχω" "dut"]
+   ["προφητείαν" "profetaziorik"]
+   ["καὶ" "eta"]
+   ["εἰδῶ" "badakit"]
+   ["τὰ" "[art.]"]
+   ["μυστήρια" "misterioak"]
+   ["πάντα" "denak"]
+   ["καὶ" "eta"]
+   ["πᾶσαν" "moto"]
+   ["τὴν" "[art.]"]
+   ["γνῶσιν," "ezagutza"]
+   ["καὶ" "eta"]
+   ["ἐὰν" "ba"]
+   ["ἔχω" "dut"]
+   ["πᾶσαν" "moto"]
+   ["τὴν" "[art.]"]
+   ["πίστιν" "fedea"]
+   ["ὥστε" "hainbeste non"]
+   ["ὄρη" "mendiak"]
+   ["μεθιστάναι," "lekuz alda ditzakedan"]
+   ["ἀγάπην" "maitasuna"]
+   ["δὲ" "baina"]
+   ["μὴ" "ez"]
+   ["ἔχω," "dut"]
+   ["οὐθέν" "ezer"]
+   ["εἰμι." "naiz"]],
+  3
+  [["καὶ" "eta"]
+   ["ἐὰν" "ba"]
+   ["ψωμίσω" "janariz hornitzen dut"]
+   ["πάντα" "dena"]
+   ["τὰ" "[art.]"]
+   ["ὑπάρχοντά" "dauzkadan gauzak"]
+   ["μου," "nire"]
+   ["καὶ" "eta"]
+   ["ἐὰν" "ba"]
+   ["παραδῶ" "ematen dut"]
+   ["τὸ" "[art.]"]
+   ["σῶμά" "gorputza"]
+   ["μου" "nire"]
+   ["ἵνα" "non"]
+   ["καυθήσομαι," "errea izan naiteken"]
+   ["ἀγάπην" "maitasuna"]
+   ["δὲ" "baina"]
+   ["μὴ" "ez"]
+   ["ἔχω," "dut"]
+   ["οὐθὲν" "ezer"]
+   ["ὠφελοῦμαι." "profitatzen naiz"]],
+  4
+  [["ἡ" "[art.]"]
+   ["ἀγάπη" "maitasuna"]
+   ["μακροθυμεῖ," "patienta du"]
+   ["χρηστεύεται" "onbera da"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη," "maitasuna"]
+   ["οὐ" "ez"]
+   ["ζηλοῖ," "jeloskortzen da"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "maitasuna"]
+   ["οὐ" "ez"]
+   ["περπερεύεται," "harroputz jokatzen du"]
+   ["οὐ" "ez"]
+   ["φυσιοῦται," "puzten da"]],
+  5
+  [["οὐκ" "ez"]
+   ["ἀσχημονεῖ," "desegoki jokatzen du"]
+   ["οὐ" "ez"]
+   ["ζητεῖ" "bilatzen du"]
+   ["τὰ" "[art.]"]
+   ["ἑαυτῆς," "bere"]
+   ["οὐ" "ez"]
+   ["παροξύνεται," "haserretzen da"]
+   ["οὐ" "ez"]
+   ["λογίζεται" "kontatzen du"]
+   ["τὸ" "[art.]"]
+   ["κακόν," "gaitza"]],
+  6
+  [["οὐ" "ez"]
+   ["χαίρει" "poztuten da"]
+   ["ἐπὶ" "gain"]
+   ["τῇ" "[art.]"]
+   ["ἀδικίᾳ," "bidegabekeriaz"]
+   ["συνχαίρει" "batera poztuten da"]
+   ["δὲ" "baina"]
+   ["τῇ" "[art.]"]
+   ["ἀληθείᾳ·" "egiaz"]],
+  7
+  [["πάντα" "dena"]
+   ["στέγει," "estaltzen du"]
+   ["πάντα" "dena"]
+   ["πιστεύει," "sinesten du"]
+   ["πάντα" "dena"]
+   ["ἐλπίζει," "itxaroten du"]
+   ["πάντα" "dena"]
+   ["ὑπομένει." "irauten du"]],
+  8
+  [["Ἡ" "[art.]"]
+   ["ἀγάπη" "maitasuna"]
+   ["οὐδέποτε" "inoiz ez"]
+   ["πίπτει·" "erortzen da"]
+   ["εἴτε" "baldin"]
+   ["δὲ" "baina"]
+   ["προφητεῖαι," "profetaziak"]
+   ["καταργηθήσονται·" "alde batera utziko dira"]
+   ["εἴτε" "baldin"]
+   ["γλῶσσαι," "hizkuntzak"]
+   ["παύσονται·" "amaituko dira"]
+   ["εἴτε" "baldin"]
+   ["γνῶσις," "ezagutza"]
+   ["καταργηθήσεται." "alde batera utziko da"]],
+  9
+  [["ἐκ" "zati"]
+   ["μέρους" "batetik"]
+   ["γὰρ" "zurekiko"]
+   ["γινώσκομεν" "ezagutzen dugu"]
+   ["καὶ" "eta"]
+   ["ἐκ" "zati"]
+   ["μέρους" "batetik"]
+   ["προφητεύομεν·" "profetizatzen dugu"]],
+  10
+  [["ὅταν" "noiz"]
+   ["δὲ" "baina"]
+   ["ἔλθῃ" "etorriko denean"]
+   ["τὸ" "[art.]"]
+   ["τέλειον," "perfektua"]
+   ["τὸ" "[art.]"]
+   ["ἐκ" "zati"]
+   ["μέρους" "batetik"]
+   ["καταργηθήσεται." "alde batera utziko da"]],
+  11
+  [["ὅτε" "noiz"]
+   ["ἤμην" "nintzen"]
+   ["νήπιος," "umea"]
+   ["ἐλάλουν" "hitz egiten nuen"]
+   ["ὡς" "bezala"]
+   ["νήπιος," "umea"]
+   ["ἐφρόνουν" "pentsatzen nuen"]
+   ["ὡς" "bezala"]
+   ["νήπιος," "umea"]
+   ["ἐλογιζόμην" "kontatzen nuen"]
+   ["ὡς" "bezala"]
+   ["νήπιος·" "umea"]
+   ["ὅτε" "noiz"]
+   ["γέγονα" "bihurri naiz"]
+   ["ἀνήρ," "gizona"]
+   ["κατήργηκα" "deuseztu dut"]
+   ["τὰ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["νηπίου." "umearen"]],
+  12
+  [["βλέπομεν" "ikusten dugu"]
+   ["γὰρ" "baumoduan"]
+   ["ἄρτι" "orain"]
+   ["δι'" "zehar"]
+   ["ἐσόπτρου" "ispiluaren"]
+   ["ἐν" "in"]
+   ["αἰνίγματι," "marmaritan"]
+   ["τότε" "orduan"]
+   ["δὲ" "berriz"]
+   ["πρόσωπον" "aurpegia"]
+   ["πρὸς" "aurrez aurre"]
+   ["πρόσωπον·" "aurpegia"]
+   ["ἄρτι" "orain"]
+   ["γινώσκω" "ezagutzen dut"]
+   ["ἐκ" "zetatik"]
+   ["μέρους," "zatiaren"]
+   ["τότε" "orduan"]
+   ["δὲ" "berriz"]
+   ["ἐπιγνώσομαι" "ezagutuko naiz"]
+   ["καθὼς" "bezala"]
+   ["καὶ" "eta"]
+   ["ἐπεγνώσθην." "ezagutua izan nintzen"]],
+  13
+  [["νυνὶ" "orain"]
+   ["δὲ" "berriz"]
+   ["μένει" "iraunean du"]
+   ["πίστις," "fedea"]
+   ["ἐλπίς," "itxaropena"]
+   ["ἀγάπη," "maitasuna"]
+   ["τὰ" "[art.]"]
+   ["τρία" "hiru"]
+   ["ταῦτα·" "hauek"]
+   ["μείζων" "handiena"]
+   ["δὲ" "berriz"]
+   ["τούτων" "hauetatik"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη." "maitasuna"]]}}

@@ -1,0 +1,263 @@
+{:lang :eu,
+ :book :3-john,
+ :chapter 1,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-21T07:42:49.420590541Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "fc2c999d059793d6924d7a256e8074a04002e7043da695cf6fdb73cefdf1be5b"}},
+ :receipts
+ {1 "2026-10-21T07:42:49.420590541Z",
+  2 "2026-10-21T07:42:49.420590541Z",
+  3 "2026-10-21T07:42:49.420590541Z",
+  4 "2026-10-21T07:42:49.420590541Z",
+  5 "2026-10-21T07:42:49.420590541Z",
+  6 "2026-10-21T07:42:49.420590541Z",
+  7 "2026-10-21T07:42:49.420590541Z",
+  8 "2026-10-21T07:42:49.420590541Z",
+  9 "2026-10-21T07:42:49.420590541Z",
+  10 "2026-10-21T07:42:49.420590541Z",
+  11 "2026-10-21T07:42:49.420590541Z",
+  12 "2026-10-21T07:42:49.420590541Z",
+  13 "2026-10-21T07:42:49.420590541Z",
+  14 "2026-10-21T07:42:49.420590541Z",
+  15 "2026-10-21T07:42:49.420590541Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὁ" "-a"]
+   ["πρεσβύτερος" "zaharrenetakoak"]
+   ["Γαΐῳ" "Gaio"]
+   ["τῷ" "-a"]
+   ["ἀγαπητῷ," "maiteari"]
+   ["ὃν" "zeina"]
+   ["ἐγὼ" "nik"]
+   ["ἀγαπῶ" "maite dut"]
+   ["ἐν" "n"]
+   ["ἀληθείᾳ." "egian"]],
+  2
+  [["Ἀγαπητέ," "Maitea"]
+   ["περὶ" "guztiz"]
+   ["πάντων" "gauza guztietan"]
+   ["εὔχομαί" "nahi dut"]
+   ["σε" "zu"]
+   ["εὐοδοῦσθαι" "aroa ibiltzen"]
+   ["καὶ" "eta"]
+   ["ὑγιαίνειν," "osasuntsu izaten"]
+   ["καθὼς" "bezala"]
+   ["εὐοδοῦταί" "aroa baitoa"]
+   ["σου" "zure"]
+   ["ἡ" "-a"]
+   ["ψυχή." "arima"]],
+  3
+  [["ἐχάρην" "poztu nintzen"]
+   ["λίαν" "oso"]
+   ["ἐρχομένων" "etortzean"]
+   ["ἀδελφῶν" "anaiei"]
+   ["καὶ" "eta"]
+   ["μαρτυρούντων" "lekukotza egiten"]
+   ["σου" "zure"]
+   ["τῇ" "-az"]
+   ["ἀληθείᾳ," "egiaz"]
+   ["καθὼς" "bezala"]
+   ["σὺ" "zu"]
+   ["ἐν" "n"]
+   ["ἀληθείᾳ" "egian"]
+   ["περιπατεῖς." "ibiltzen zara"]],
+  4
+  [["μειζοτέραν" "handiagoa"]
+   ["τούτων" "hau baino"]
+   ["οὐκ" "ez"]
+   ["ἔχω" "dut"]
+   ["χαράν," "pozik"]
+   ["ἵνα" "zen"]
+   ["ἀκούω" "entzuten dudan"]
+   ["τὰ" "-ak"]
+   ["ἐμὰ" "nire"]
+   ["τέκνα" "haurrak"]
+   ["ἐν" "n"]
+   ["τῇ" "-an"]
+   ["ἀληθείᾳ" "egia"]
+   ["περιπατοῦντα." "ibiltzen direnean"]],
+  5
+  [["ἀγαπητέ," "Maitea"]
+   ["πιστὸν" "leialki"]
+   ["ποιεῖς" "egiten duzu"]
+   ["ὃ" "zer"]
+   ["ἐὰν" "ba"]
+   ["ἐργάσῃ" "egiten baduzu"]
+   ["εἰς" "orentzat"]
+   ["τοὺς" "-entzako"]
+   ["ἀδελφοὺς" "anaiak"]
+   ["καὶ" "eta"]
+   ["τοῦτο" "hori"]
+   ["ξένους," "kanpotarrak"]],
+  6
+  [["οἳ" "haiek"]
+   ["ἐμαρτύρησάν" "lekukotza egin dute"]
+   ["σου" "zure"]
+   ["τῇ" "-az"]
+   ["ἀγάπῃ" "maitasun"]
+   ["ἐνώπιον" "aurrean"]
+   ["ἐκκλησίας," "elizaren"]
+   ["οὓς" "haiek"]
+   ["καλῶς" "ondo"]
+   ["ποιήσεις" "egingo duzu"]
+   ["προπέμψας" "aurrera bidaliz"]
+   ["ἀξίως" "duintasunez"]
+   ["τοῦ" "-aren"]
+   ["θεοῦ·" "Jainkoaren"]],
+  7
+  [["ὑπὲρ" "bait"]
+   ["γὰρ" "izenaren"]
+   ["τοῦ" "-aren"]
+   ["ὀνόματος" "izen"]
+   ["ἐξῆλθαν" "irten ziren"]
+   ["μηδὲν" "ezer ez"]
+   ["λαμβάνοντες" "hartuta"]
+   ["ἀπὸ" "-engandik"]
+   ["τῶν" "-en"]
+   ["ἐθνικῶν." "jentilengandik"]],
+  8
+  [["ἡμεῖς" "Gu"]
+   ["οὖν" "beraz"]
+   ["ὀφείλομεν" "zor diogu"]
+   ["ὑπολαμβάνειν" "jaso behar dugu"]
+   ["τοὺς" "-ak"]
+   ["τοιούτους," "halakoak"]
+   ["ἵνα" "zen"]
+   ["συνεργοὶ" "lankide"]
+   ["γινώμεθα" "gertatzen garen"]
+   ["τῇ" "-arekin"]
+   ["ἀληθείᾳ." "egia"]],
+  9
+  [["ἔγραψά" "idatzia nuen"]
+   ["τι" "zerbait"]
+   ["τῇ" "-ari"]
+   ["ἐκκλησίᾳ·" "elizari"]
+   ["ἀλλ'" "baina"]
+   ["ὁ" "-a"]
+   ["φιλοπρωτεύων" "lehen izan nahi duenak"]
+   ["αὐτῶν" "haien"]
+   ["Διοτρέφης" "Diotrefes"]
+   ["οὐκ" "ez"]
+   ["ἐπιδέχεται" "onartzen"]
+   ["ἡμᾶς." "gu"]],
+  10
+  [["διὰ" "hargatik"]
+   ["τοῦτο," "hau"]
+   ["ἐὰν" "ba"]
+   ["ἔλθω," "etorriz gero"]
+   ["ὑπομνήσω" "gogoraraziko diot"]
+   ["αὐτοῦ" "bere"]
+   ["τὰ" "-ak"]
+   ["ἔργα" "egitekoak"]
+   ["ἃ" "zeinak"]
+   ["ποιεῖ," "egiten dituen"]
+   ["λόγοις" "hitzekin"]
+   ["πονηροῖς" "gaiztoekin"]
+   ["φλυαρῶν" "arrazo gabe hitz egiten"]
+   ["ἡμᾶς·" "gu"]
+   ["καὶ" "eta"]
+   ["μὴ" "ez"]
+   ["ἀρκούμενος" "asinik"]
+   ["ἐπὶ" "n"]
+   ["τούτοις" "hauekin"]
+   ["οὔτε" "ezta"]
+   ["αὐτὸς" "bera"]
+   ["ἐπιδέχεται" "onartzen ez"]
+   ["τοὺς" "-ak"]
+   ["ἀδελφοὺς" "anaiak"]
+   ["καὶ" "eta"]
+   ["τοὺς" "-ak"]
+   ["βουλομένους" "nahi dituenak"]
+   ["κωλύει" "galarazten ditu"]
+   ["καὶ" "eta"]
+   ["τῆς" "-tik"]
+   ["ἐκκλησίας" "elizatik"]
+   ["ἐκβάλλει." "bota egiten ditu"]],
+  11
+  [["Ἀγαπητέ," "maitea"]
+   ["μὴ" "ez"]
+   ["μιμοῦ" "imitatzea"]
+   ["τὸ" "[art.]"]
+   ["κακὸν" "gaiztoa"]
+   ["ἀλλὰ" "baizik"]
+   ["τὸ" "[art.]"]
+   ["ἀγαθόν." "ona"]
+   ["ὁ" "[art.]"]
+   ["ἀγαθοποιῶν" "on egiten duena"]
+   ["ἐκ" "-tik"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Jainkoaren"]
+   ["ἐστιν·" "da"]
+   ["ὁ" "[art.]"]
+   ["κακοποιῶν" "gaiztoa egiten duena"]
+   ["οὐχ" "ez"]
+   ["ἑώρακεν" "ikusi du"]
+   ["τὸν" "[art.]"]
+   ["θεόν." "Jainkoa"]],
+  12
+  [["Δημητρίῳ" "Demetriori"]
+   ["μεμαρτύρηται" "testigantza eman diote"]
+   ["ὑπὸ" "-gatik"]
+   ["πάντων" "guztien"]
+   ["καὶ" "eta"]
+   ["ὑπὸ" "-gatik"]
+   ["αὐτῆς" "beraren"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας·" "egiazkoaren"]
+   ["καὶ" "eta"]
+   ["ἡμεῖς" "gu"]
+   ["δὲ" "berriz"]
+   ["μαρτυροῦμεν," "testigantza egiten dugu"]
+   ["καὶ" "eta"]
+   ["οἶδας" "badakizu"]
+   ["ὅτι" "non"]
+   ["ἡ" "[art.]"]
+   ["μαρτυρία" "testigantza"]
+   ["ἡμῶν" "gure"]
+   ["ἀληθής" "egiazkoa"]
+   ["ἐστιν." "da"]],
+  13
+  [["Πολλὰ" "Asko"]
+   ["εἶχον" "nuen"]
+   ["γράψαι" "idaztea"]
+   ["σοι," "zuretzat"]
+   ["ἀλλ'" "baina"]
+   ["οὐ" "ez"]
+   ["θέλω" "nahi dut"]
+   ["διὰ" "-gatik"]
+   ["μέλανος" "tintaren"]
+   ["καὶ" "eta"]
+   ["καλάμου" "kanaberaren"]
+   ["σοι" "zuretzat"]
+   ["γράφειν·" "idaztea"]],
+  14
+  [["ἐλπίζω" "itxaroten dut"]
+   ["δὲ" "berriz"]
+   ["εὐθέως" "laster"]
+   ["σε" "zu"]
+   ["ἰδεῖν," "ikustea"]
+   ["καὶ" "eta"]
+   ["στόμα" "aho batetik ahoara"]
+   ["πρὸς" "-ra"]
+   ["στόμα" "ahora"]
+   ["λαλήσομεν." "hitz egingo dugu"]],
+  15
+  [["εἰρήνη" "Bakea"]
+   ["σοι." "zuretzat"]
+   ["ἀσπάζονταί" "agurtzen zaituzte"]
+   ["σε" "zu"]
+   ["οἱ" "[art.]"]
+   ["φίλοι." "lagunek"]
+   ["ἀσπάζου" "agur itzazu"]
+   ["τοὺς" "[art.]"]
+   ["φίλους" "lagunak"]
+   ["κατ'" "izenaren"]
+   ["ὄνομα." "arabera"]]}}

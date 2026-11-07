@@ -1,0 +1,521 @@
+{:lang :eu,
+ :book :galatians,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-21T07:42:49.420590541Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "78b94b8455dd0416c1de29695e76932df6ef622440f0b17c4dd8a85a73a484a6"}},
+ :receipts
+ {1 "2026-10-21T07:42:49.420590541Z",
+  2 "2026-10-21T07:42:49.420590541Z",
+  3 "2026-10-21T07:42:49.420590541Z",
+  4 "2026-10-21T07:42:49.420590541Z",
+  5 "2026-10-21T07:42:49.420590541Z",
+  6 "2026-10-21T07:42:49.420590541Z",
+  7 "2026-10-21T07:42:49.420590541Z",
+  8 "2026-10-21T07:42:49.420590541Z",
+  9 "2026-10-21T07:42:49.420590541Z",
+  10 "2026-10-21T07:42:49.420590541Z",
+  11 "2026-10-21T07:42:49.420590541Z",
+  12 "2026-10-21T07:42:49.420590541Z",
+  13 "2026-10-21T07:42:49.420590541Z",
+  14 "2026-10-21T07:42:49.420590541Z",
+  15 "2026-10-21T07:42:49.420590541Z",
+  16 "2026-10-21T07:42:49.420590541Z",
+  17 "2026-10-21T07:42:49.420590541Z",
+  18 "2026-10-21T07:42:49.420590541Z",
+  19 "2026-10-21T07:42:49.420590541Z",
+  20 "2026-10-21T07:42:49.420590541Z",
+  21 "2026-10-21T07:42:49.420590541Z",
+  22 "2026-10-21T07:42:49.420590541Z",
+  23 "2026-10-21T07:42:49.420590541Z",
+  24 "2026-10-21T07:42:49.420590541Z",
+  25 "2026-10-21T07:42:49.420590541Z",
+  26 "2026-10-21T07:42:49.420590541Z",
+  27 "2026-10-21T07:42:49.420590541Z",
+  28 "2026-10-21T07:42:49.420590541Z",
+  29 "2026-10-21T07:42:49.420590541Z",
+  30 "2026-10-21T07:42:49.420590541Z",
+  31 "2026-10-21T07:42:49.420590541Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Λέγω" "esaten dut"]
+   ["δέ," "berriz"]
+   ["ἐφ'" "zezán"]
+   ["ὅσον" "denbora"]
+   ["χρόνον" "tarte"]
+   ["ὁ" "[art.]"]
+   ["κληρονόμος" "oinordekoak"]
+   ["νήπιός" "haurra"]
+   ["ἐστιν," "da"]
+   ["οὐδὲν" "ezer ez"]
+   ["διαφέρει" "desberdintzen"]
+   ["δούλου" "esklabo baten"]
+   ["κύριος" "jauna"]
+   ["πάντων" "guztien"]
+   ["ὤν," "izanik"]],
+  2
+  [["ἀλλὰ" "baizik"]
+   ["ὑπὸ" "pean"]
+   ["ἐπιτρόπους" "zaintzaileren"]
+   ["ἐστὶν" "da"]
+   ["καὶ" "eta"]
+   ["οἰκονόμους" "etxeko administratzaileen"]
+   ["ἄχρι" "arte"]
+   ["τῆς" "[art.]"]
+   ["προθεσμίας" "ezarritako epearean"]
+   ["τοῦ" "[art.]"]
+   ["πατρός." "aitaren"]],
+  3
+  [["οὕτως" "honela"]
+   ["καὶ" "ere"]
+   ["ἡμεῖς," "gu"]
+   ["ὅτε" "noiz"]
+   ["ἦμεν" "ginen"]
+   ["νήπιοι," "haurrak"]
+   ["ὑπὸ" "pean"]
+   ["τὰ" "[art.]"]
+   ["στοιχεῖα" "oinarrizko elementuak"]
+   ["τοῦ" "[art.]"]
+   ["κόσμου" "munduaren"]
+   ["ἤμεθα" "ginen"]
+   ["δεδουλωμένοι·" "esklabotuak"]],
+  4
+  [["ὅτε" "noiz"]
+   ["δὲ" "berriz"]
+   ["ἦλθεν" "etorri zen"]
+   ["τὸ" "[art.]"]
+   ["πλήρωμα" "betetzea"]
+   ["τοῦ" "[art.]"]
+   ["χρόνου," "denboraren"]
+   ["ἐξαπέστειλεν" "bidali zuen"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Jainkoak"]
+   ["τὸν" "[art.]"]
+   ["υἱὸν" "semea"]
+   ["αὐτοῦ," "bera"]
+   ["γενόμενον" "jaiotako"]
+   ["ἐκ" "tik"]
+   ["γυναικός," "emakume"]
+   ["γενόμενον" "egina"]
+   ["ὑπὸ" "pean"]
+   ["νόμον," "legearen"]],
+  5
+  [["ἵνα" "dela"]
+   ["τοὺς" "[art.]"]
+   ["ὑπὸ" "pean"]
+   ["νόμον" "legea"]
+   ["ἐξαγοράσῃ," "erosteko"]
+   ["ἵνα" "dela"]
+   ["τὴν" "[art.]"]
+   ["υἱοθεσίαν" "seme egitea"]
+   ["ἀπολάβωμεν." "jaso dezagun"]],
+  6
+  [["ὅτι" "zelako"]
+   ["δέ" "berriz"]
+   ["ἐστε" "zarete"]
+   ["υἱοί," "semeak"]
+   ["ἐξαπέστειλεν" "bidali zuen"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Jainkoak"]
+   ["τὸ" "[art.]"]
+   ["πνεῦμα" "Espiritua"]
+   ["τοῦ" "[art.]"]
+   ["υἱοῦ" "semearen"]
+   ["αὐτοῦ" "beraren"]
+   ["εἰς" "bara"]
+   ["τὰς" "[art.]"]
+   ["καρδίας" "bihotzetan"]
+   ["ἡμῶν," "gure"]
+   ["κρᾶζον·" "oihuka"]
+   ["Ἀββᾶ" "Abba"]
+   ["ὁ" "[art.]"]
+   ["πατήρ." "aita"]],
+  7
+  [["ὥστε" "beraz"]
+   ["οὐκέτι" "jada ez"]
+   ["εἶ" "zaude"]
+   ["δοῦλος" "esklabo"]
+   ["ἀλλὰ" "baizik"]
+   ["υἱός·" "seme"]
+   ["εἰ" "baiedz"]
+   ["δὲ" "berriz"]
+   ["υἱός," "seme"]
+   ["καὶ" "ere"]
+   ["κληρονόμος" "oinordeko"]
+   ["διὰ" "bidez"]
+   ["θεοῦ." "Jainkoaren"]],
+  8
+  [["Ἀλλὰ" "baizik"]
+   ["τότε" "orduan"]
+   ["μὲν" "zen"]
+   ["οὐκ" "ez"]
+   ["εἰδότες" "ezagutzen"]
+   ["θεὸν" "Jainkoa"]
+   ["ἐδουλεύσατε" "esklabu zineten"]
+   ["τοῖς" "[art.]"]
+   ["φύσει" "izaeraz"]
+   ["μὴ" "ez"]
+   ["οὖσιν" "zirenei"]
+   ["θεοῖς·" "jainkoei"]],
+  9
+  [["νῦν" "orain"]
+   ["δὲ" "berriz"]
+   ["γνόντες" "ezagututa"]
+   ["θεόν," "Jainkoa"]
+   ["μᾶλλον" "areago"]
+   ["δὲ" "berriz"]
+   ["γνωσθέντες" "ezagututa"]
+   ["ὑπὸ" "gatik"]
+   ["θεοῦ," "Jainkoaren"]
+   ["πῶς" "nola"]
+   ["ἐπιστρέφετε" "itzultzen zaretete"]
+   ["πάλιν" "berriro"]
+   ["ἐπὶ" "gainera"]
+   ["τὰ" "[art.]"]
+   ["ἀσθενῆ" "ahulak"]
+   ["καὶ" "eta"]
+   ["πτωχὰ" "txiroak"]
+   ["στοιχεῖα," "elementuak"]
+   ["οἷς" "haiei"]
+   ["πάλιν" "berriro"]
+   ["ἄνωθεν" "hasieratik"]
+   ["δουλεῦσαι" "esklabu izateko"]
+   ["θέλετε;" "nahi duzue"]],
+  10
+  [["ἡμέρας" "egunak"]
+   ["παρατηρεῖσθε" "zorrotz begiratzen dituzue"]
+   ["καὶ" "eta"]
+   ["μῆνας" "hilabeteak"]
+   ["καὶ" "eta"]
+   ["καιροὺς" "sasoietan"]
+   ["καὶ" "eta"]
+   ["ἐνιαυτούς." "urteak"]],
+  11
+  [["φοβοῦμαι" "beldur naiz"]
+   ["ὑμᾶς" "zuen"]
+   ["μήπως" "ola"]
+   ["εἰκῇ" "alferrik"]
+   ["κεκοπίακα" "nekatu naiz"]
+   ["εἰς" "ren alde"]
+   ["ὑμᾶς." "zuen"]],
+  12
+  [["Γίνεσθε" "izan zaitezte"]
+   ["ὡς" "bezala"]
+   ["ἐγώ," "ni"]
+   ["ὅτι" "zeren"]
+   ["κἀγὼ" "ni ere"]
+   ["ὡς" "bezala"]
+   ["ὑμεῖς," "zuok"]
+   ["ἀδελφοί," "anaiak"]
+   ["δέομαι" "erregutzen dizuet"]
+   ["ὑμῶν." "zuen"]
+   ["οὐδέν" "ezer"]
+   ["με" "ni"]
+   ["ἠδικήσατε·" "gaizki tratatu ninduzuen"]],
+  13
+  [["οἴδατε" "badakizue"]
+   ["δὲ" "baina"]
+   ["ὅτι" "zeren"]
+   ["δι'" "bitartez"]
+   ["ἀσθένειαν" "gaixotasun"]
+   ["τῆς" "[art.]"]
+   ["σαρκὸς" "haragiaren"]
+   ["εὐηγγελισάμην" "ebanjelioa predikatu nuen"]
+   ["ὑμῖν" "zurei"]
+   ["τὸ" "[art.]"]
+   ["πρότερον," "lehenengo aldiz"]],
+  14
+  [["καὶ" "eta"]
+   ["τὸν" "[art.]"]
+   ["πειρασμὸν" "proba"]
+   ["ὑμῶν" "zuen"]
+   ["ἐν" "n"]
+   ["τῇ" "[art.]"]
+   ["σαρκί" "haragian"]
+   ["μου" "nire"]
+   ["οὐκ" "ez"]
+   ["ἐξουθενήσατε" "gutxietsi duzue"]
+   ["οὐδὲ" "ez ere"]
+   ["ἐξεπτύσατε," "baztertu ninduzuen"]
+   ["ἀλλὰ" "baizik"]
+   ["ὡς" "bezala"]
+   ["ἄγγελον" "aingeru"]
+   ["θεοῦ" "Jainkoaren"]
+   ["ἐδέξασθέ" "jaso ninduzuen"]
+   ["με," "ni"]
+   ["ὡς" "bezala"]
+   ["Χριστὸν" "Kristo"]
+   ["Ἰησοῦν." "Jesus"]],
+  15
+  [["ποῦ" "non"]
+   ["οὖν" "beraz"]
+   ["ὁ" "[art.]"]
+   ["μακαρισμὸς" "zoriontasun"]
+   ["ὑμῶν;" "zuen"]
+   ["μαρτυρῶ" "lekukotasuna ematen dut"]
+   ["γὰρ" "zeren"]
+   ["ὑμῖν" "zurei"]
+   ["ὅτι" "zeren"]
+   ["εἰ" "ba"]
+   ["δυνατὸν" "posible izanez gero"]
+   ["τοὺς" "[art.]"]
+   ["ὀφθαλμοὺς" "begiak"]
+   ["ὑμῶν" "zuen"]
+   ["ἐξορύξαντες" "aterata"]
+   ["ἐδώκατέ" "emango zenizkiozkoten"]
+   ["μοι." "niri"]],
+  16
+  [["ὥστε" "hala"]
+   ["ἐχθρὸς" "etsai"]
+   ["ὑμῶν" "zuen"]
+   ["γέγονα" "bilakatu naiz"]
+   ["ἀληθεύων" "egia esanez"]
+   ["ὑμῖν;" "zurei"]],
+  17
+  [["ζηλοῦσιν" "jasaiten zaituzte"]
+   ["ὑμᾶς" "zuek"]
+   ["οὐ" "ez"]
+   ["καλῶς," "ongi"]
+   ["ἀλλὰ" "baizik"]
+   ["ἐκκλεῖσαι" "baztertzeko"]
+   ["ὑμᾶς" "zuek"]
+   ["θέλουσιν," "nahi dute"]
+   ["ἵνα" "zedin"]
+   ["αὐτοὺς" "berak"]
+   ["ζηλοῦτε." "jarraitu ziezaieten"]],
+  18
+  [["καλὸν" "eder da"]
+   ["δὲ" "baina"]
+   ["ζηλοῦσθαι" "jasaitua izatea"]
+   ["ἐν" "zeren"]
+   ["καλῷ" "gauza onean"]
+   ["πάντοτε," "beti"]
+   ["καὶ" "eta"]
+   ["μὴ" "ez"]
+   ["μόνον" "bakarrik"]
+   ["ἐν" "zeren"]
+   ["τῷ" "orduan"]
+   ["παρεῖναί" "nireganago"]
+   ["με" "ni"]
+   ["πρὸς" "zuek"]
+   ["ὑμᾶς," "nagoenean"]],
+  19
+  [["τέκνα" "haurrak"]
+   ["μου," "nire"]
+   ["οὓς" "nori"]
+   ["πάλιν" "berriro"]
+   ["ὠδίνω" "erditzen naiz"]
+   ["μέχρις" "arte"]
+   ["οὗ" "hura"]
+   ["μορφωθῇ" "eratu dadin"]
+   ["Χριστὸς" "Kristo"]
+   ["ἐν" "zeren"]
+   ["ὑμῖν," "zuen"]],
+  20
+  [["ἤθελον" "nahi nuen"]
+   ["δὲ" "baina"]
+   ["παρεῖναι" "egotea"]
+   ["πρὸς" "zuekin"]
+   ["ὑμᾶς" "zuek"]
+   ["ἄρτι," "orain"]
+   ["καὶ" "eta"]
+   ["ἀλλάξαι" "aldatzeko"]
+   ["τὴν" "nire"]
+   ["φωνήν" "ahotsa"]
+   ["μου," "nire"]
+   ["ὅτι" "zeren"]
+   ["ἀποροῦμαι" "ez dakit zer egin"]
+   ["ἐν" "zeren"]
+   ["ὑμῖν." "zuengan"]],
+  21
+  [["Λέγετέ" "esan"]
+   ["μοι," "niri"]
+   ["οἱ" "zeren"]
+   ["ὑπὸ" "azpian"]
+   ["νόμον" "legearen"]
+   ["θέλοντες" "nahi duzuelarik"]
+   ["εἶναι," "izan"]
+   ["τὸν" "legea"]
+   ["νόμον" "legea"]
+   ["οὐκ" "ez"]
+   ["ἀκούετε;" "entzuten duzue"]],
+  22
+  [["γέγραπται" "idatzita dago"]
+   ["γὰρ" "zeren"]
+   ["ὅτι" "zelako"]
+   ["Ἀβραὰμ" "Avrahamek"]
+   ["δύο" "bi"]
+   ["υἱοὺς" "seme"]
+   ["ἔσχεν," "izan zituen"]
+   ["ἕνα" "bat"]
+   ["ἐκ" "zeren"]
+   ["τῆς" "neskamearen"]
+   ["παιδίσκης" "neskame"]
+   ["καὶ" "eta"]
+   ["ἕνα" "bat"]
+   ["ἐκ" "zeren"]
+   ["τῆς" "emakume askearen"]
+   ["ἐλευθέρας." "askea"]],
+  23
+  [["ἀλλ'" "baina"]
+   ["ὁ" "[art.]"]
+   ["μὲν" "alde batera"]
+   ["ἐκ" "-tik"]
+   ["τῆς" "[art.]"]
+   ["παιδίσκης" "neskamearen"]
+   ["κατὰ" "ara"]
+   ["σάρκα" "haragia"]
+   ["γεγέννηται," "jaio da"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "berriz"]
+   ["ἐκ" "-tik"]
+   ["τῆς" "[art.]"]
+   ["ἐλευθέρας" "askearen"]
+   ["διὰ" "bidez"]
+   ["τῆς" "[art.]"]
+   ["ἐπαγγελίας." "promesaren"]],
+  24
+  [["ἅτινά" "zein"]
+   ["ἐστιν" "da"]
+   ["ἀλληγορούμενα·" "allegoria gisa esanda"]
+   ["αὗται" "hauek"]
+   ["γάρ" "izan ere"]
+   ["εἰσιν" "dira"]
+   ["δύο" "bi"]
+   ["διαθῆκαι," "itun"]
+   ["μία" "bat"]
+   ["μὲν" "alde batera"]
+   ["ἀπὸ" "-tik"]
+   ["ὄρους" "mendiaren"]
+   ["Σινᾶ," "Sinai"]
+   ["εἰς" "-rako"]
+   ["δουλίαν" "esklabotza"]
+   ["γεννῶσα," "erditzen duena"]
+   ["ἥτις" "zeina"]
+   ["ἐστὶν" "da"]
+   ["Ἄγαρ." "Agar"]],
+  25
+  [["τὸ" "[art.]"]
+   ["γὰρ" "izan ere"]
+   ["Σινᾶ" "Sinai"]
+   ["ὄρος" "mendia"]
+   ["ἐστὶν" "da"]
+   ["ἐν" "-tan"]
+   ["τῇ" "[art.]"]
+   ["Ἀραβίᾳ·" "Arabian"]
+   ["συνστοιχεῖ" "dago lerrokatuta"]
+   ["δὲ" "berriz"]
+   ["τῇ" "[art.]"]
+   ["νῦν" "orain"]
+   ["Ἱερουσαλήμ," "Ieruxalaim"]
+   ["δουλεύει" "esklabu da"]
+   ["γὰρ" "izan ere"]
+   ["μετὰ" "-rekin"]
+   ["τῶν" "[art.]"]
+   ["τέκνων" "haurren"]
+   ["αὐτῆς." "beren"]],
+  26
+  [["ἡ" "[art.]"]
+   ["δὲ" "berriz"]
+   ["ἄνω" "gora"]
+   ["Ἱερουσαλὴμ" "Ieruxalaim"]
+   ["ἐλευθέρα" "askea"]
+   ["ἐστίν," "da"]
+   ["ἥτις" "zeina"]
+   ["ἐστὶν" "da"]
+   ["μήτηρ" "ama"]
+   ["ἡμῶν·" "gure"]],
+  27
+  [["γέγραπται" "idatzita dago"]
+   ["γάρ," "izan ere"]
+   ["εὐφράνθητι," "poztu zaitez"]
+   ["στεῖρα" "antzu"]
+   ["ἡ" "[art.]"]
+   ["οὐ" "ez"]
+   ["τίκτουσα·" "erditzen duena"]
+   ["ῥῆξον" "zabaldu itzazu"]
+   ["καὶ" "eta"]
+   ["βόησον," "oihu egin"]
+   ["ἡ" "[art.]"]
+   ["οὐκ" "ez"]
+   ["ὠδίνουσα·" "erditzen ari dena"]
+   ["ὅτι" "izan ere"]
+   ["πολλὰ" "asko"]
+   ["τὰ" "[art.]"]
+   ["τέκνα" "haurrak"]
+   ["τῆς" "[art.]"]
+   ["ἐρήμου" "bakartiaren"]
+   ["μᾶλλον" "gehiago"]
+   ["ἢ" "baino"]
+   ["τῆς" "[art.]"]
+   ["ἐχούσης" "duenaren"]
+   ["τὸν" "[art.]"]
+   ["ἄνδρα." "senarra"]],
+  28
+  [["ὑμεῖς" "zuok"]
+   ["δέ," "berriz"]
+   ["ἀδελφοί," "anaiaak"]
+   ["κατὰ" "ara"]
+   ["Ἰσαὰκ" "Itzhak"]
+   ["ἐπαγγελίας" "promesaren"]
+   ["τέκνα" "haurrak"]
+   ["ἐστέ." "zarete"]],
+  29
+  [["ἀλλ'" "baina"]
+   ["ὥσπερ" "bezala"]
+   ["τότε" "orduan"]
+   ["ὁ" "[art.]"]
+   ["κατὰ" "ara"]
+   ["σάρκα" "haragia"]
+   ["γεννηθεὶς" "jaio zenak"]
+   ["ἐδίωκεν" "jazarri zuen"]
+   ["τὸν" "[art.]"]
+   ["κατὰ" "ara"]
+   ["πνεῦμα," "espiritua"]
+   ["οὕτως" "horrela"]
+   ["καὶ" "ere"]
+   ["νῦν." "orain"]],
+  30
+  [["ἀλλὰ" "baina"]
+   ["τί" "zer"]
+   ["λέγει" "dio"]
+   ["ἡ" "[art.]"]
+   ["γραφή;" "idazkiunak"]
+   ["ἔκβαλε" "bota ezazu"]
+   ["τὴν" "[art.]"]
+   ["παιδίσκην" "neskamea"]
+   ["καὶ" "eta"]
+   ["τὸν" "[art.]"]
+   ["υἱὸν" "semea"]
+   ["αὐτῆς," "beren"]
+   ["οὐ" "ez"]
+   ["γὰρ" "izan ere"]
+   ["μὴ" "ez"]
+   ["κληρονομήσει" "heredatuko du"]
+   ["ὁ" "[art.]"]
+   ["υἱὸς" "semeak"]
+   ["τῆς" "[art.]"]
+   ["παιδίσκης" "neskamearen"]
+   ["μετὰ" "-rekin"]
+   ["τοῦ" "[art.]"]
+   ["υἱοῦ" "semearen"]
+   ["τῆς" "[art.]"]
+   ["ἐλευθέρας." "askearen"]],
+  31
+  [["διό," "beraz"]
+   ["ἀδελφοί," "anaiaak"]
+   ["οὐκ" "ez"]
+   ["ἐσμὲν" "gara"]
+   ["παιδίσκης" "neskamearen"]
+   ["τέκνα" "haurrak"]
+   ["ἀλλὰ" "baizik"]
+   ["τῆς" "[art.]"]
+   ["ἐλευθέρας." "askearen"]]}}

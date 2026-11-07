@@ -1,0 +1,278 @@
+{:lang :eu,
+ :book :2-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-21T07:42:49.420590541Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "e4e2f9d8e5570790f2f919c59a134537e032972bd9d0feb8a853def17986f0cd"}},
+ :receipts
+ {1 "2026-10-21T07:42:49.420590541Z",
+  2 "2026-10-21T07:42:49.420590541Z",
+  3 "2026-10-21T07:42:49.420590541Z",
+  4 "2026-10-21T07:42:49.420590541Z",
+  5 "2026-10-21T07:42:49.420590541Z",
+  6 "2026-10-21T07:42:49.420590541Z",
+  7 "2026-10-21T07:42:49.420590541Z",
+  8 "2026-10-21T07:42:49.420590541Z",
+  9 "2026-10-21T07:42:49.420590541Z",
+  10 "2026-10-21T07:42:49.420590541Z",
+  11 "2026-10-21T07:42:49.420590541Z",
+  12 "2026-10-21T07:42:49.420590541Z",
+  13 "2026-10-21T07:42:49.420590541Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τρίτον" "hirugarren aldiz"]
+   ["τοῦτο" "hau"]
+   ["ἔρχομαι" "nator"]
+   ["πρὸς" "runtz"]
+   ["ὑμᾶς·" "zuengana"]
+   ["ἐπὶ" "aho baten"]
+   ["στόματος" "ahoz"]
+   ["δύο" "bi"]
+   ["μαρτύρων" "lekukoren"]
+   ["καὶ" "eta"]
+   ["τριῶν" "hiren"]
+   ["σταθήσεται" "finkatuko da"]
+   ["πᾶν" "esoan"]
+   ["ῥῆμα." "hitza"]],
+  2
+  [["προείρηκα" "aurrez esan dut"]
+   ["καὶ" "eta"]
+   ["προλέγω" "aurretik esaten dut"]
+   ["ὡς" "bezala"]
+   ["παρὼν" "present nengoela"]
+   ["τὸ" "[art.]"]
+   ["δεύτερον" "bigarren aldiz"]
+   ["καὶ" "eta"]
+   ["ἀπὼν" "ez nengoenean"]
+   ["νῦν" "orain"]
+   ["τοῖς" "[art.]"]
+   ["προημαρτηκόσιν" "aurrez bekatu zutenei"]
+   ["καὶ" "eta"]
+   ["τοῖς" "[art.]"]
+   ["λοιποῖς" "gainerakoei"]
+   ["πᾶσιν," "denei"]
+   ["ὅτι" "ze"]
+   ["ἐὰν" "ba"]
+   ["ἔλθω" "etorriko naiz"]
+   ["εἰς" "runtz"]
+   ["τὸ" "[art.]"]
+   ["πάλιν" "berriro"]
+   ["οὐ" "ez"]
+   ["φείσομαι," "izango dut errukirik"]],
+  3
+  [["ἐπεὶ" "izan ere"]
+   ["δοκιμὴν" "proba"]
+   ["ζητεῖτε" "bilatzen duzue"]
+   ["τοῦ" "[art.]"]
+   ["ἐν" "niregan"]
+   ["ἐμοὶ" "niri"]
+   ["λαλοῦντος" "hitz egiten duen"]
+   ["Χριστοῦ·" "Kristoren"]
+   ["ὃς" "zeinak"]
+   ["εἰς" "runtz"]
+   ["ὑμᾶς" "zuengana"]
+   ["οὐκ" "ez"]
+   ["ἀσθενεῖ" "ahul da"]
+   ["ἀλλὰ" "baizik eta"]
+   ["δυνατεῖ" "aldarra da"]
+   ["ἐν" "runtz"]
+   ["ὑμῖν." "zuen artean"]],
+  4
+  [["καὶ" "eta"]
+   ["γὰρ" "ze"]
+   ["ἐσταυρώθη" "gurutziltzatua izan zen"]
+   ["ἐξ" "gatik"]
+   ["ἀσθενείας," "ahultasunaren"]
+   ["ἀλλὰ" "baizik eta"]
+   ["ζῇ" "bizi da"]
+   ["ἐκ" "gatik"]
+   ["δυνάμεως" "boterearen"]
+   ["θεοῦ." "Jainkoaren"]
+   ["καὶ" "eta"]
+   ["γὰρ" "ze"]
+   ["ἡμεῖς" "gu"]
+   ["ἀσθενοῦμεν" "ahul gara"]
+   ["ἐν" "runtz"]
+   ["αὐτῷ," "berarekin"]
+   ["ἀλλὰ" "baizik eta"]
+   ["ζήσομεν" "biziko gara"]
+   ["σὺν" "runtz"]
+   ["αὐτῷ" "berarekin"]
+   ["ἐκ" "gatik"]
+   ["δυνάμεως" "boterearen"]
+   ["θεοῦ" "Jainkoaren"]
+   ["εἰς" "runtz"]
+   ["ὑμᾶς." "zuengana"]],
+  5
+  [["ἑαυτοὺς" "zeuek"]
+   ["πειράζετε" "probatu itzazue"]
+   ["εἰ" "ea"]
+   ["ἐστὲ" "zareten"]
+   ["ἐν" "runtz"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "fedean"]
+   ["ἑαυτοὺς" "zeuek"]
+   ["δοκιμάζετε·" "aztertu itzazue"]
+   ["ἢ" "ala"]
+   ["οὐκ" "ez"]
+   ["ἐπιγινώσκετε" "ezagutzen ez duzue"]
+   ["ἑαυτοὺς" "zeuek"]
+   ["ὅτι" "ze"]
+   ["Χριστὸς" "Kristo"]
+   ["Ἰησοῦς" "Jesus"]
+   ["ἐν" "runtz"]
+   ["ὑμῖν;" "zuen baitan dagoen"]
+   ["εἰ" "ea"]
+   ["μήτι" "ote"]
+   ["ἀδόκιμοί" "ez onetsiak"]
+   ["ἐστε." "zareten"]],
+  6
+  [["ἐλπίζω" "itxaroten dut"]
+   ["δὲ" "baina"]
+   ["ὅτι" "ze"]
+   ["γνώσεσθε" "jakingo duzue"]
+   ["ὅτι" "ze"]
+   ["ἡμεῖς" "gu"]
+   ["οὐκ" "ez"]
+   ["ἐσμὲν" "gara"]
+   ["ἀδόκιμοι." "ez onetsiak"]],
+  7
+  [["εὐχόμεθα" "otoitz egiten dugu"]
+   ["δὲ" "baina"]
+   ["πρὸς" "runtz"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Jainkoari"]
+   ["μὴ" "ez"]
+   ["ποιῆσαι" "egiteko"]
+   ["ὑμᾶς" "zuengana"]
+   ["κακὸν" "gaizkirik"]
+   ["μηδέν," "ezer"]
+   ["οὐχ" "ez"]
+   ["ἵνα" "zentz"]
+   ["ἡμεῖς" "gu"]
+   ["δόκιμοι" "onetsiak"]
+   ["φανῶμεν," "ager gaitezen"]
+   ["ἀλλ'" "baizik eta"]
+   ["ἵνα" "zentz"]
+   ["ὑμεῖς" "zuek"]
+   ["τὸ" "[art.]"]
+   ["καλὸν" "ona"]
+   ["ποιῆτε," "egiten duzuen"]
+   ["ἡμεῖς" "gu"]
+   ["δὲ" "baina"]
+   ["ὡς" "bezala"]
+   ["ἀδόκιμοι" "ez onetsiak"]
+   ["ὦμεν." "geratu gaitezela"]],
+  8
+  [["οὐ" "ez"]
+   ["γὰρ" "ze"]
+   ["δυνάμεθά" "garaitezke"]
+   ["τι" "ezer"]
+   ["κατὰ" "kontra"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας," "egiazkoaren"]
+   ["ἀλλὰ" "baizik eta"]
+   ["ὑπὲρ" "aldez"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας." "egiazkoaren"]],
+  9
+  [["χαίρομεν" "poz gaitezke"]
+   ["γὰρ" "zurez"]
+   ["ὅταν" "noiz"]
+   ["ἡμεῖς" "gu"]
+   ["ἀσθενῶμεν," "ahul garenean"]
+   ["ὑμεῖς" "zuek"]
+   ["δὲ" "berriz"]
+   ["δυνατοὶ" "indartsu"]
+   ["ἦτε·" "zaitezela"]
+   ["τοῦτο" "hau"]
+   ["καὶ" "eta"]
+   ["εὐχόμεθα," "otoitz egiten dugu"]
+   ["τὴν" "[art.]"]
+   ["ὑμῶν" "zuren"]
+   ["κατάρτισιν." "osaketa"]],
+  10
+  [["διὰ" "honen"]
+   ["τοῦτο" "hau"]
+   ["ταῦτα" "gauzak"]
+   ["ἀπὼν" "kanpoan nagoenean"]
+   ["γράφω," "idazten dut"]
+   ["ἵνα" "zein"]
+   ["παρὼν" "presentean"]
+   ["μὴ" "ez"]
+   ["ἀποτόμως" "gogor"]
+   ["χρήσωμαι" "erabiltzeko"]
+   ["κατὰ" "arabera"]
+   ["τὴν" "[art.]"]
+   ["ἐξουσίαν" "agintea"]
+   ["ἣν" "zeina"]
+   ["ὁ" "[art.]"]
+   ["κύριος" "Jaunak"]
+   ["ἔδωκέν" "eman"]
+   ["μοι," "niri"]
+   ["εἰς" "...rako"]
+   ["οἰκοδομὴν" "eraikuntza"]
+   ["καὶ" "eta"]
+   ["οὐκ" "ez"]
+   ["εἰς" "...rako"]
+   ["καθαίρεσιν." "botaldia"]],
+  11
+  [["Λοιπόν," "Gainerakoan"]
+   ["ἀδελφοί," "anaiak"]
+   ["χαίρετε," "poeza dezazuela"]
+   ["καταρτίζεσθε," "zosatzeko"]
+   ["παρακαλεῖσθε," "eroso zaitezten"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "bera"]
+   ["φρονεῖτε," "pentsatzea"]
+   ["εἰρηνεύετε," "bakean bizi"]
+   ["καὶ" "eta"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Jainkoa"]
+   ["τῆς" "[art.]"]
+   ["ἀγάπης" "maitasunaren"]
+   ["καὶ" "eta"]
+   ["εἰρήνης" "bakearen"]
+   ["ἔσται" "izango da"]
+   ["μεθ'" "...rekin"]
+   ["ὑμῶν." "zuengan"]],
+  12
+  [["ἀσπάσασθε" "Agorde iezaiezue"]
+   ["ἀλλήλους" "elkarri"]
+   ["ἐν" "...tan"]
+   ["ἁγίῳ" "santu"]
+   ["φιλήματι." "musu"]
+   ["ἀσπάζονται" "agurtzen"]
+   ["ὑμᾶς" "zaituztete"]
+   ["οἱ" "[art.]"]
+   ["ἅγιοι" "santuak"]
+   ["πάντες." "guztiak"]],
+  13
+  [["Ἡ" "[art.]"]
+   ["χάρις" "grazia"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "Jaunaren"]
+   ["Ἰησοῦ" "Jesus"]
+   ["Χριστοῦ" "Kristoren"]
+   ["καὶ" "eta"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "maitasuna"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Jainkoaren"]
+   ["καὶ" "eta"]
+   ["ἡ" "[art.]"]
+   ["κοινωνία" "kidegoa"]
+   ["τοῦ" "[art.]"]
+   ["ἁγίου" "santuaren"]
+   ["πνεύματος" "Espirituaren"]
+   ["μετὰ" "...rekin"]
+   ["πάντων" "guztien"]
+   ["ὑμῶν." "zuren"]]}}
